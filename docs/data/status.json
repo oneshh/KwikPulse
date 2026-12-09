@@ -1,7 +1,7 @@
 {
-  "last_successful_run": "2026-12-08T14:21:13.082030+00:00",
+  "last_successful_run": "2026-12-09T16:37:04.082268+00:00",
   "fetched_this_run": 159,
-  "valid_this_run": 126,
-  "unique_articles_stored": 219,
+  "valid_this_run": 125,
+  "unique_articles_stored": 220,
   "collection_method": "Google News RSS search; not an exhaustive media census"
 }
